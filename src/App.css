@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+/* ================= NAVBAR ================= */
+
+nav {
+  width: 100%;
+  height: 60px;
+  border-bottom: 1px solid #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+}
+
+nav h3 {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+/* ================= PAGE ================= */
+
+.container {
+  width: 100%;
+  min-height: calc(100vh - 60px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.form-container,
+.profile-container {
+  width: 80%;
+  max-width: 900px;
+  margin-top: 60px;
+}
+
+/* ================= HEADING ================= */
+
+.form-container h1,
+.profile-container h1 {
+  font-size: 48px;
+  font-weight: 300;
+  margin-bottom: 40px;
+}
+
+/* ================= FORM ================= */
+
+form {
+  width: 100%;
+}
+
+form input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #fff;
+  color: white;
+  padding: 15px 0;
+  padding-left: 10px;
+  margin-bottom: 25px;
+  font-size: 16px;
+  outline: none;
+}
+
+form input::placeholder {
+  color: #9c9c9c;
+}
+
+/* ================= MESSAGE ================= */
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.success {
+  margin-top: 10px;
+  color: limegreen;
+  margin-bottom: 20px;
+}
+
+/* ================= BUTTON ================= */
+
+button {
+  width: 140px;
+  height: 45px;
+  background: white;
+  color: black;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+button:hover {
+  background: #ddd;
+}
+
+/* ================= PROFILE ================= */
+
+.profile-container p {
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-weight: 300;
+}
+
+.profile-container span {
+  font-weight: 500;
+}
+
+.logout-btn {
+  margin-top: 20px;
+}
+
+.profile-container p {
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: white;
+}
+
+.profile-container span {
+  font-weight: 400;
+}
+
+.logout-btn {
+  width: 120px;
+  height: 40px;
+  margin-top: 20px;
+}
